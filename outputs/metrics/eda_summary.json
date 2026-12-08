@@ -1,0 +1,1837 @@
+{
+  "total_images": 5932,
+  "corrupted_images": [],
+  "classes": [
+    "Bacterialblight",
+    "Blast",
+    "Brownspot",
+    "Tungro"
+  ],
+  "class_counts": {
+    "Bacterialblight": 1584,
+    "Blast": 1440,
+    "Brownspot": 1600,
+    "Tungro": 1308
+  },
+  "unique_group_counts": {
+    "Bacterialblight": 264,
+    "Blast": 160,
+    "Brownspot": 200,
+    "Tungro": 477
+  },
+  "color_modes": {
+    "RGB": 5776,
+    "RGBA": 156
+  },
+  "top_resolutions": {
+    "300x300": 4624,
+    "295x221": 12,
+    "499x332": 12,
+    "221x295": 12,
+    "288x216": 11,
+    "521x348": 11,
+    "284x426": 10,
+    "331x497": 10,
+    "381x571": 10,
+    "216x288": 9
+  },
+  "resolution_by_class": [
+    {
+      "class": "Bacterialblight",
+      "resolution": "300x300",
+      "count": 1584
+    },
+    {
+      "class": "Blast",
+      "resolution": "300x300",
+      "count": 1440
+    },
+    {
+      "class": "Brownspot",
+      "resolution": "300x300",
+      "count": 1600
+    },
+    {
+      "class": "Tungro",
+      "resolution": "209x278",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "210x280",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "211x281",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "212x283",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "212x284",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "213x283",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "213x286",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "214x284",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "214x285",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "214x286",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "215x286",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "215x287",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "216x287",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "216x288",
+      "count": 9
+    },
+    {
+      "class": "Tungro",
+      "resolution": "216x289",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "217x289",
+      "count": 9
+    },
+    {
+      "class": "Tungro",
+      "resolution": "219x291",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "219x292",
+      "count": 9
+    },
+    {
+      "class": "Tungro",
+      "resolution": "220x293",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "220x294",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "220x295",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "221x295",
+      "count": 12
+    },
+    {
+      "class": "Tungro",
+      "resolution": "221x296",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "222x296",
+      "count": 9
+    },
+    {
+      "class": "Tungro",
+      "resolution": "223x296",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "223x297",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "223x298",
+      "count": 8
+    },
+    {
+      "class": "Tungro",
+      "resolution": "224x297",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "224x299",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "224x300",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "225x299",
+      "count": 8
+    },
+    {
+      "class": "Tungro",
+      "resolution": "225x300",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "225x301",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "227x301",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "227x303",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "228x303",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "228x304",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "229x306",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "230x306",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "231x307",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "231x309",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "232x309",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "232x310",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "232x311",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "235x313",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "236x316",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "237x317",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "238x317",
+      "count": 7
+    },
+    {
+      "class": "Tungro",
+      "resolution": "239x318",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "239x320",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "240x320",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "244x325",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "248x330",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "249x374",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "250x375",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "251x376",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "252x378",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "252x379",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "253x379",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "253x380",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "254x381",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "255x381",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "255x382",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "255x384",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "256x342",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "256x384",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "257x384",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "257x386",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "257x387",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "258x345",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "258x387",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "268x401",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "269x404",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "270x405",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "273x410",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "273x411",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "274x411",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "275x411",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "278x209",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "278x417",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "279x418",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "279x419",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "279x420",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "280x210",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "281x211",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "281x422",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "282x423",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "283x212",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "283x213",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "283x423",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "283x424",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "283x425",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "283x426",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "284x212",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "284x214",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "284x425",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "284x426",
+      "count": 10
+    },
+    {
+      "class": "Tungro",
+      "resolution": "285x214",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "285x428",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "286x213",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "286x214",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "286x215",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "287x215",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "287x216",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "287x430",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "288x216",
+      "count": 11
+    },
+    {
+      "class": "Tungro",
+      "resolution": "289x216",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "289x217",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "291x219",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "292x219",
+      "count": 8
+    },
+    {
+      "class": "Tungro",
+      "resolution": "293x220",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "294x220",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "294x443",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "295x220",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "295x221",
+      "count": 12
+    },
+    {
+      "class": "Tungro",
+      "resolution": "296x221",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "296x222",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "296x223",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "296x445",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "297x223",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "297x224",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "297x445",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "297x446",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "298x223",
+      "count": 7
+    },
+    {
+      "class": "Tungro",
+      "resolution": "298x446",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "298x447",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "298x448",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "299x224",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "299x225",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "300x224",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "300x225",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "301x225",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "301x227",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "303x227",
+      "count": 7
+    },
+    {
+      "class": "Tungro",
+      "resolution": "303x228",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "303x454",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "304x228",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "304x456",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "306x229",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "306x230",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "307x231",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "309x231",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "309x232",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "309x412",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "310x232",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "311x232",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "311x467",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "312x469",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "313x235",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "313x468",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "313x470",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "315x474",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "316x236",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "317x237",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "317x238",
+      "count": 8
+    },
+    {
+      "class": "Tungro",
+      "resolution": "317x474",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "318x239",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "318x476",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "318x477",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "318x478",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "318x479",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "319x479",
+      "count": 7
+    },
+    {
+      "class": "Tungro",
+      "resolution": "320x239",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "320x240",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "320x478",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "320x479",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "320x480",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "325x244",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "325x488",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "326x488",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "328x494",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "329x493",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "329x494",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "329x495",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "330x248",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "330x493",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "330x494",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "330x495",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "330x496",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "331x494",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "331x495",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "331x496",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "331x497",
+      "count": 10
+    },
+    {
+      "class": "Tungro",
+      "resolution": "332x496",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "332x497",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "332x498",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "332x499",
+      "count": 8
+    },
+    {
+      "class": "Tungro",
+      "resolution": "333x498",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "333x500",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "335x503",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "336x504",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "336x505",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "337x505",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "340x510",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "341x511",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "341x512",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "341x513",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "342x256",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "342x512",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "344x515",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "344x516",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "344x517",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "345x258",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "345x518",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "346x518",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "346x519",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "347x519",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "347x520",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "347x522",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "348x521",
+      "count": 8
+    },
+    {
+      "class": "Tungro",
+      "resolution": "349x523",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "352x528",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "353x529",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "354x530",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "354x531",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "354x532",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "357x535",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "357x536",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "358x536",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "358x537",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "358x538",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "359x537",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "359x538",
+      "count": 9
+    },
+    {
+      "class": "Tungro",
+      "resolution": "359x539",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "362x544",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "374x249",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "375x250",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "376x251",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "378x252",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "379x252",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "379x253",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "380x253",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "380x571",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "381x254",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "381x255",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "381x571",
+      "count": 10
+    },
+    {
+      "class": "Tungro",
+      "resolution": "382x255",
+      "count": 8
+    },
+    {
+      "class": "Tungro",
+      "resolution": "384x255",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "384x256",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "384x257",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "386x257",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "387x257",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "387x258",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "395x593",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "399x597",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "399x598",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "400x599",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "401x268",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "401x601",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "402x603",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "404x269",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "405x270",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "410x273",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "411x273",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "411x274",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "411x275",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "412x309",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "417x278",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "418x279",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "419x279",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "420x279",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "422x281",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "423x282",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "423x283",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "424x283",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "425x283",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "425x284",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "426x283",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "426x284",
+      "count": 9
+    },
+    {
+      "class": "Tungro",
+      "resolution": "428x285",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "430x287",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "443x294",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "445x296",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "445x297",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "446x297",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "446x298",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "447x298",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "448x298",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "454x303",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "456x304",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "467x311",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "468x313",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "469x312",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "470x313",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "474x315",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "474x317",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "476x318",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "477x318",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "478x318",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "478x320",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "479x318",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "479x319",
+      "count": 7
+    },
+    {
+      "class": "Tungro",
+      "resolution": "479x320",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "480x320",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "488x325",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "488x326",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "493x329",
+      "count": 9
+    },
+    {
+      "class": "Tungro",
+      "resolution": "493x330",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "494x328",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "494x329",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "494x330",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "494x331",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "495x329",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "495x330",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "495x331",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "496x330",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "496x331",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "496x332",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "497x331",
+      "count": 9
+    },
+    {
+      "class": "Tungro",
+      "resolution": "497x332",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "498x332",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "498x333",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "499x332",
+      "count": 12
+    },
+    {
+      "class": "Tungro",
+      "resolution": "500x333",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "503x335",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "504x336",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "505x336",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "505x337",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "510x340",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "511x341",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "512x341",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "512x342",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "513x341",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "515x344",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "516x344",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "517x344",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "518x345",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "518x346",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "519x346",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "519x347",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "520x347",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "521x348",
+      "count": 11
+    },
+    {
+      "class": "Tungro",
+      "resolution": "522x347",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "523x349",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "528x352",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "529x353",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "530x354",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "531x354",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "532x354",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "535x357",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "536x357",
+      "count": 7
+    },
+    {
+      "class": "Tungro",
+      "resolution": "536x358",
+      "count": 6
+    },
+    {
+      "class": "Tungro",
+      "resolution": "537x358",
+      "count": 8
+    },
+    {
+      "class": "Tungro",
+      "resolution": "537x359",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "538x358",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "538x359",
+      "count": 9
+    },
+    {
+      "class": "Tungro",
+      "resolution": "539x359",
+      "count": 4
+    },
+    {
+      "class": "Tungro",
+      "resolution": "544x362",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "571x380",
+      "count": 5
+    },
+    {
+      "class": "Tungro",
+      "resolution": "571x381",
+      "count": 9
+    },
+    {
+      "class": "Tungro",
+      "resolution": "593x395",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "597x399",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "598x399",
+      "count": 3
+    },
+    {
+      "class": "Tungro",
+      "resolution": "599x400",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "601x401",
+      "count": 2
+    },
+    {
+      "class": "Tungro",
+      "resolution": "603x402",
+      "count": 2
+    }
+  ],
+  "dhash_duplicate_buckets": 1573,
+  "total_unique_dhashes": 3204
+}
