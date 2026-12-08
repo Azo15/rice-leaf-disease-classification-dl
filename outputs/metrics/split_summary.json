@@ -1,0 +1,45 @@
+{
+  "total_images": 5932,
+  "target_size": [
+    224,
+    224
+  ],
+  "split_totals": {
+    "train": 4102,
+    "val": 526,
+    "test": 1304
+  },
+  "split_ratios": {
+    "train": 69.15,
+    "val": 8.87,
+    "test": 21.98
+  },
+  "per_class_counts": {
+    "Bacterialblight": {
+      "train": 1110,
+      "val": 132,
+      "test": 342,
+      "Total": 1584
+    },
+    "Blast": {
+      "train": 1008,
+      "val": 144,
+      "test": 288,
+      "Total": 1440
+    },
+    "Brownspot": {
+      "train": 1143,
+      "val": 73,
+      "test": 384,
+      "Total": 1600
+    },
+    "Tungro": {
+      "train": 841,
+      "val": 177,
+      "test": 290,
+      "Total": 1308
+    }
+  },
+  "group_leakage_count": 0,
+  "dhash_leakage_count": 0
+}
