@@ -1,0 +1,31 @@
+# Virtual environments
+.venv/
+venv/
+env/
+
+# Python cache & artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.ipynb_checkpoints/
+
+# Raw dataset archives and extracted images (too large for GitHub)
+*.zip
+data/raw/
+data/processed/
+data/splits/train/
+data/splits/val/
+data/splits/test/
+
+# Saved model weights (large binary files)
+models/*.h5
+models/*.keras
+models/*.weights.h5
+models/*.pb
+*.onnx
+
+# Logs & temporary files
+logs/
+*.log
+.DS_Store
+Thumbs.db
