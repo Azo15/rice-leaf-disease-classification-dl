@@ -1,0 +1,7 @@
+Model,Bacterialblight,Blast,Brownspot,Tungro
+ResNet50 (TL),0.8106,0.7676,0.8291,0.9667
+DenseNet121 (TL),0.804,0.7516,0.8017,0.9732
+EfficientNetB0 (TL),0.7932,0.7561,0.7965,0.9748
+Tuned Custom CNN (Optuna),0.7747,0.7725,0.7673,0.9699
+Baseline Custom CNN,0.6914,0.72,0.6845,0.9983
+MobileNetV2 (TL),0.6366,0.588,0.7888,0.934
