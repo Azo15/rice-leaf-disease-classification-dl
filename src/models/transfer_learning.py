@@ -33,14 +33,7 @@ BACKBONE_REGISTRY = {
 }
 
 
-_register_serializable = (
-    keras.saving.register_keras_serializable
-    if hasattr(keras, "saving")
-    else keras.utils.register_keras_serializable
-)
-
-
-@_register_serializable(package="RiceDL")
+@tf.keras.utils.register_keras_serializable(package="RiceDL")
 class BackbonePreprocess(layers.Layer):
     """Serializable preprocessing layer wrapping keras.applications preprocess_input."""
 
