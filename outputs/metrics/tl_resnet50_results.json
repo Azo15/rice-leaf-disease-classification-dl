@@ -1,0 +1,51 @@
+{
+  "model_name": "tl_resnet50",
+  "train_accuracy_best": 1.0,
+  "val_accuracy_best": 0.9258555173873901,
+  "test_accuracy": 0.8404907975460123,
+  "balanced_accuracy": 0.8510028326023391,
+  "mcc": 0.7923857989975795,
+  "precision_macro": 0.8495234560172644,
+  "recall_macro": 0.8510028326023391,
+  "f1_macro": 0.8434960787933949,
+  "roc_auc_macro": 0.9719400911722793,
+  "classification_report": {
+    "Bacterialblight": {
+      "precision": 0.8720538720538721,
+      "recall": 0.7573099415204678,
+      "f1-score": 0.810641627543036,
+      "support": 342.0
+    },
+    "Blast": {
+      "precision": 0.6754617414248021,
+      "recall": 0.8888888888888888,
+      "f1-score": 0.767616191904048,
+      "support": 288.0
+    },
+    "Brownspot": {
+      "precision": 0.9150943396226415,
+      "recall": 0.7578125,
+      "f1-score": 0.8290598290598291,
+      "support": 384.0
+    },
+    "Tungro": {
+      "precision": 0.9354838709677419,
+      "recall": 1.0,
+      "f1-score": 0.9666666666666667,
+      "support": 290.0
+    },
+    "accuracy": 0.8404907975460123,
+    "macro avg": {
+      "precision": 0.8495234560172644,
+      "recall": 0.8510028326023391,
+      "f1-score": 0.8434960787933949,
+      "support": 1304.0
+    },
+    "weighted avg": {
+      "precision": 0.8554156094850512,
+      "recall": 0.8404907975460123,
+      "f1-score": 0.8412616622549016,
+      "support": 1304.0
+    }
+  }
+}
