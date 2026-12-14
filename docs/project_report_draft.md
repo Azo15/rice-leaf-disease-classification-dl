@@ -100,7 +100,29 @@ Tüm 6 model aynı sızıntısız Test veri seti (**N = 1.304**) üzerinde değe
 | **Baseline Custom CNN** | 0.6914 | 0.7200 | 0.6845 | **0.9983** |
 | **MobileNetV2 (TL)** | 0.6366 | 0.5880 | 0.7888 | 0.9340 |
 
-*(Her model için `training_curves.png`, `confusion_matrix.png`, `roc_curve.png` ile toplu karşılaştırma grafikleri `model_comparison_metrics.png` ve `model_comparison_per_class_f1.png` dosyalarında sunulmuştur.)*
+### Detaylı Classification Report Özeti (Support: Bacterialblight=342, Blast=288, Brownspot=384, Tungro=290)
+
+**ResNet50 (TL) — En Başarılı Model (Test Acc: 0.8405):**
+| Sınıf / Ortalama | Precision | Recall | F1-Score | Support |
+| :--- | :---: | :---: | :---: | :---: |
+| Bacterialblight | 0.8721 | 0.7573 | 0.8106 | 342 |
+| Blast | 0.6755 | 0.8889 | 0.7676 | 288 |
+| Brownspot | 0.9151 | 0.7578 | 0.8291 | 384 |
+| Tungro | 0.9355 | 1.0000 | 0.9667 | 290 |
+| macro avg | 0.8495 | 0.8510 | 0.8435 | 1304 |
+| weighted avg | 0.8554 | 0.8405 | 0.8413 | 1304 |
+
+**Tuned Custom CNN (Optuna) (Test Acc: 0.8167):**
+| Sınıf / Ortalama | Precision | Recall | F1-Score | Support |
+| :--- | :---: | :---: | :---: | :---: |
+| Bacterialblight | 0.7804 | 0.7690 | 0.7747 | 342 |
+| Blast | 0.8596 | 0.7014 | 0.7725 | 288 |
+| Brownspot | 0.7311 | 0.8073 | 0.7673 | 384 |
+| Tungro | 0.9416 | 1.0000 | 0.9699 | 290 |
+| macro avg | 0.8282 | 0.8194 | 0.8211 | 1304 |
+| weighted avg | 0.8192 | 0.8167 | 0.8154 | 1304 |
+
+*(Tüm 6 modelin tam Classification Report tabloları `docs/YAZ20411_GRP26_Rice_Leaf_Disease_Raporu.pdf` içerisinde Bölüm 6.3'te yer almaktadır. Her model için `training_curves.png`, `confusion_matrix.png`, `roc_curve.png` ile toplu karşılaştırma grafikleri `model_comparison_metrics.png` ve `model_comparison_per_class_f1.png` dosyalarında sunulmuştur.)*
 
 ---
 
