@@ -10,15 +10,27 @@ Styling rules enforced:
 - Cover page adapted directly from the KLU reference report template.
 """
 
+import json
 import subprocess
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 FIG_DIR = ROOT / "outputs" / "figures"
+METRIC_DIR = ROOT / "outputs" / "metrics"
 ASSETS_DIR = ROOT / "docs" / "assets"
 HTML_OUT = ROOT / "docs" / "report.html"
 PDF_OUT = ROOT / "docs" / "YAZ20411_GRP26_Rice_Leaf_Disease_Raporu.pdf"
 EDGE_EXE = Path(r"C:\Program Files (x86)\Microsoft\Edge\Application\msedge.exe")
+
+REPORT_MODELS = [
+    ("tl_resnet50", "ResNet50 (Transfer Learning — En Başarılı Model)"),
+    ("tl_densenet121", "DenseNet121 (Transfer Learning)"),
+    ("tl_efficientnetb0", "EfficientNetB0 (Transfer Learning)"),
+    ("tuned_custom_cnn", "Tuned Custom CNN (Optuna)"),
+    ("baseline_custom_cnn", "Baseline Custom CNN"),
+    ("tl_mobilenetv2", "MobileNetV2 (Transfer Learning)"),
+]
+CLASS_LABELS = ["Bacterialblight", "Blast", "Brownspot", "Tungro"]
 
 
 def uri(path: Path) -> str:
@@ -26,9 +38,52 @@ def uri(path: Path) -> str:
     return path.resolve().as_uri()
 
 
+def build_classification_reports_html() -> str:
+    """Render full per-model Classification Report tables from JSON results."""
+    blocks = []
+    for key, title in REPORT_MODELS:
+        data = json.loads((METRIC_DIR / f"{key}_results.json").read_text(encoding="utf-8"))
+        rep = data["classification_report"]
+        rows = []
+        for label in CLASS_LABELS + ["macro avg", "weighted avg"]:
+            entry = rep[label]
+            rows.append(
+                f"<tr>"
+                f"<td>{label}</td>"
+                f"<td class='num'>{entry['precision']:.4f}</td>"
+                f"<td class='num'>{entry['recall']:.4f}</td>"
+                f"<td class='num'>{entry['f1-score']:.4f}</td>"
+                f"<td class='num'>{int(entry['support'])}</td>"
+                f"</tr>"
+            )
+        blocks.append(
+            f"""
+            <div style="page-break-inside: avoid; margin-bottom: 10pt;">
+              <p style="margin-bottom: 4pt;"><strong>{title} (Test Accuracy: {rep['accuracy']:.4f})</strong></p>
+              <table style="margin-top: 0;">
+                <thead>
+                  <tr>
+                    <th>Sınıf / Ortalama</th>
+                    <th class="num">Precision</th>
+                    <th class="num">Recall</th>
+                    <th class="num">F1-Score</th>
+                    <th class="num">Support</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {''.join(rows)}
+                </tbody>
+              </table>
+            </div>
+            """
+        )
+    return "\n".join(blocks)
+
+
 def build_html() -> str:
     """Construct complete HTML document styled strictly in Times New Roman 12/14/16pt black."""
     logo_uri = uri(ASSETS_DIR / "klu_logo.jpg")
+    cls_reports_html = build_classification_reports_html()
     demo_path = ASSETS_DIR / "streamlit_demo.png"
     demo_block = ""
     if demo_path.exists():
@@ -895,7 +950,15 @@ def build_html() -> str:
     <figcaption>Şekil 12: Altı Modelin Hastalık Sınıflarına Göre Test F1-Score Isı Haritası</figcaption>
   </figure>
 
-  <h2>6.3 Sonuçların Teknik Yorumu</h2>
+  <h2>6.3 Modellerin Detaylı Classification Report Çıktıları</h2>
+  <p>
+    Proje dokümanı Bölüm 4.3 gereğince her model için test kümesi (N = 1.304) üzerinde hesaplanan sınıf bazlı
+    <em>Precision</em>, <em>Recall</em>, <em>F1-Score</em> ve örneklem sayısı (<em>Support</em>) değerlerini
+    içeren tam Classification Report tabloları aşağıda sunulmuştur:
+  </p>
+  {cls_reports_html}
+
+  <h2>6.4 Sonuçların Teknik Yorumu</h2>
   <ul>
     <li><strong>ResNet50 Liderliği:</strong> Artık bağlantılar (<em>residual connections</em>) derin katmanlarda
       ince leke özelliklerinin korunmasını sağlamış; %84,05 Test Doğruluğu, 0,7924 MCC ve 0,9719 ROC AUC ile
