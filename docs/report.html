@@ -854,7 +854,128 @@
     <figcaption>Şekil 12: Altı Modelin Hastalık Sınıflarına Göre Test F1-Score Isı Haritası</figcaption>
   </figure>
 
-  <h2>6.3 Sonuçların Teknik Yorumu</h2>
+  <h2>6.3 Modellerin Detaylı Classification Report Çıktıları</h2>
+  <p>
+    Proje dokümanı Bölüm 4.3 gereğince her model için test kümesi (N = 1.304) üzerinde hesaplanan sınıf bazlı
+    <em>Precision</em>, <em>Recall</em>, <em>F1-Score</em> ve örneklem sayısı (<em>Support</em>) değerlerini
+    içeren tam Classification Report tabloları aşağıda sunulmuştur:
+  </p>
+  
+            <div style="page-break-inside: avoid; margin-bottom: 10pt;">
+              <p style="margin-bottom: 4pt;"><strong>ResNet50 (Transfer Learning — En Başarılı Model) (Test Accuracy: 0.8405)</strong></p>
+              <table style="margin-top: 0;">
+                <thead>
+                  <tr>
+                    <th>Sınıf / Ortalama</th>
+                    <th class="num">Precision</th>
+                    <th class="num">Recall</th>
+                    <th class="num">F1-Score</th>
+                    <th class="num">Support</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Bacterialblight</td><td class='num'>0.8721</td><td class='num'>0.7573</td><td class='num'>0.8106</td><td class='num'>342</td></tr><tr><td>Blast</td><td class='num'>0.6755</td><td class='num'>0.8889</td><td class='num'>0.7676</td><td class='num'>288</td></tr><tr><td>Brownspot</td><td class='num'>0.9151</td><td class='num'>0.7578</td><td class='num'>0.8291</td><td class='num'>384</td></tr><tr><td>Tungro</td><td class='num'>0.9355</td><td class='num'>1.0000</td><td class='num'>0.9667</td><td class='num'>290</td></tr><tr><td>macro avg</td><td class='num'>0.8495</td><td class='num'>0.8510</td><td class='num'>0.8435</td><td class='num'>1304</td></tr><tr><td>weighted avg</td><td class='num'>0.8554</td><td class='num'>0.8405</td><td class='num'>0.8413</td><td class='num'>1304</td></tr>
+                </tbody>
+              </table>
+            </div>
+            
+
+            <div style="page-break-inside: avoid; margin-bottom: 10pt;">
+              <p style="margin-bottom: 4pt;"><strong>DenseNet121 (Transfer Learning) (Test Accuracy: 0.8298)</strong></p>
+              <table style="margin-top: 0;">
+                <thead>
+                  <tr>
+                    <th>Sınıf / Ortalama</th>
+                    <th class="num">Precision</th>
+                    <th class="num">Recall</th>
+                    <th class="num">F1-Score</th>
+                    <th class="num">Support</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Bacterialblight</td><td class='num'>0.7818</td><td class='num'>0.8275</td><td class='num'>0.8040</td><td class='num'>342</td></tr><tr><td>Blast</td><td class='num'>0.7099</td><td class='num'>0.7986</td><td class='num'>0.7516</td><td class='num'>288</td></tr><tr><td>Brownspot</td><td class='num'>0.8942</td><td class='num'>0.7266</td><td class='num'>0.8017</td><td class='num'>384</td></tr><tr><td>Tungro</td><td class='num'>0.9477</td><td class='num'>1.0000</td><td class='num'>0.9732</td><td class='num'>290</td></tr><tr><td>macro avg</td><td class='num'>0.8334</td><td class='num'>0.8382</td><td class='num'>0.8326</td><td class='num'>1304</td></tr><tr><td>weighted avg</td><td class='num'>0.8359</td><td class='num'>0.8298</td><td class='num'>0.8294</td><td class='num'>1304</td></tr>
+                </tbody>
+              </table>
+            </div>
+            
+
+            <div style="page-break-inside: avoid; margin-bottom: 10pt;">
+              <p style="margin-bottom: 4pt;"><strong>EfficientNetB0 (Transfer Learning) (Test Accuracy: 0.8267)</strong></p>
+              <table style="margin-top: 0;">
+                <thead>
+                  <tr>
+                    <th>Sınıf / Ortalama</th>
+                    <th class="num">Precision</th>
+                    <th class="num">Recall</th>
+                    <th class="num">F1-Score</th>
+                    <th class="num">Support</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Bacterialblight</td><td class='num'>0.7692</td><td class='num'>0.8187</td><td class='num'>0.7932</td><td class='num'>342</td></tr><tr><td>Blast</td><td class='num'>0.7069</td><td class='num'>0.8125</td><td class='num'>0.7561</td><td class='num'>288</td></tr><tr><td>Brownspot</td><td class='num'>0.9013</td><td class='num'>0.7135</td><td class='num'>0.7965</td><td class='num'>384</td></tr><tr><td>Tungro</td><td class='num'>0.9508</td><td class='num'>1.0000</td><td class='num'>0.9748</td><td class='num'>290</td></tr><tr><td>macro avg</td><td class='num'>0.8321</td><td class='num'>0.8362</td><td class='num'>0.8301</td><td class='num'>1304</td></tr><tr><td>weighted avg</td><td class='num'>0.8348</td><td class='num'>0.8267</td><td class='num'>0.8264</td><td class='num'>1304</td></tr>
+                </tbody>
+              </table>
+            </div>
+            
+
+            <div style="page-break-inside: avoid; margin-bottom: 10pt;">
+              <p style="margin-bottom: 4pt;"><strong>Tuned Custom CNN (Optuna) (Test Accuracy: 0.8167)</strong></p>
+              <table style="margin-top: 0;">
+                <thead>
+                  <tr>
+                    <th>Sınıf / Ortalama</th>
+                    <th class="num">Precision</th>
+                    <th class="num">Recall</th>
+                    <th class="num">F1-Score</th>
+                    <th class="num">Support</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Bacterialblight</td><td class='num'>0.7804</td><td class='num'>0.7690</td><td class='num'>0.7747</td><td class='num'>342</td></tr><tr><td>Blast</td><td class='num'>0.8596</td><td class='num'>0.7014</td><td class='num'>0.7725</td><td class='num'>288</td></tr><tr><td>Brownspot</td><td class='num'>0.7311</td><td class='num'>0.8073</td><td class='num'>0.7673</td><td class='num'>384</td></tr><tr><td>Tungro</td><td class='num'>0.9416</td><td class='num'>1.0000</td><td class='num'>0.9699</td><td class='num'>290</td></tr><tr><td>macro avg</td><td class='num'>0.8282</td><td class='num'>0.8194</td><td class='num'>0.8211</td><td class='num'>1304</td></tr><tr><td>weighted avg</td><td class='num'>0.8192</td><td class='num'>0.8167</td><td class='num'>0.8154</td><td class='num'>1304</td></tr>
+                </tbody>
+              </table>
+            </div>
+            
+
+            <div style="page-break-inside: avoid; margin-bottom: 10pt;">
+              <p style="margin-bottom: 4pt;"><strong>Baseline Custom CNN (Test Accuracy: 0.7630)</strong></p>
+              <table style="margin-top: 0;">
+                <thead>
+                  <tr>
+                    <th>Sınıf / Ortalama</th>
+                    <th class="num">Precision</th>
+                    <th class="num">Recall</th>
+                    <th class="num">F1-Score</th>
+                    <th class="num">Support</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Bacterialblight</td><td class='num'>0.6150</td><td class='num'>0.7895</td><td class='num'>0.6914</td><td class='num'>342</td></tr><tr><td>Blast</td><td class='num'>0.8491</td><td class='num'>0.6250</td><td class='num'>0.7200</td><td class='num'>288</td></tr><tr><td>Brownspot</td><td class='num'>0.7033</td><td class='num'>0.6667</td><td class='num'>0.6845</td><td class='num'>384</td></tr><tr><td>Tungro</td><td class='num'>1.0000</td><td class='num'>0.9966</td><td class='num'>0.9983</td><td class='num'>290</td></tr><tr><td>macro avg</td><td class='num'>0.7918</td><td class='num'>0.7694</td><td class='num'>0.7735</td><td class='num'>1304</td></tr><tr><td>weighted avg</td><td class='num'>0.7783</td><td class='num'>0.7630</td><td class='num'>0.7639</td><td class='num'>1304</td></tr>
+                </tbody>
+              </table>
+            </div>
+            
+
+            <div style="page-break-inside: avoid; margin-bottom: 10pt;">
+              <p style="margin-bottom: 4pt;"><strong>MobileNetV2 (Transfer Learning) (Test Accuracy: 0.7408)</strong></p>
+              <table style="margin-top: 0;">
+                <thead>
+                  <tr>
+                    <th>Sınıf / Ortalama</th>
+                    <th class="num">Precision</th>
+                    <th class="num">Recall</th>
+                    <th class="num">F1-Score</th>
+                    <th class="num">Support</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  <tr><td>Bacterialblight</td><td class='num'>0.6329</td><td class='num'>0.6404</td><td class='num'>0.6366</td><td class='num'>342</td></tr><tr><td>Blast</td><td class='num'>0.6160</td><td class='num'>0.5625</td><td class='num'>0.5880</td><td class='num'>288</td></tr><tr><td>Brownspot</td><td class='num'>0.8104</td><td class='num'>0.7682</td><td class='num'>0.7888</td><td class='num'>384</td></tr><tr><td>Tungro</td><td class='num'>0.8761</td><td class='num'>1.0000</td><td class='num'>0.9340</td><td class='num'>290</td></tr><tr><td>macro avg</td><td class='num'>0.7339</td><td class='num'>0.7428</td><td class='num'>0.7368</td><td class='num'>1304</td></tr><tr><td>weighted avg</td><td class='num'>0.7355</td><td class='num'>0.7408</td><td class='num'>0.7368</td><td class='num'>1304</td></tr>
+                </tbody>
+              </table>
+            </div>
+            
+
+  <h2>6.4 Sonuçların Teknik Yorumu</h2>
   <ul>
     <li><strong>ResNet50 Liderliği:</strong> Artık bağlantılar (<em>residual connections</em>) derin katmanlarda
       ince leke özelliklerinin korunmasını sağlamış; %84,05 Test Doğruluğu, 0,7924 MCC ve 0,9719 ROC AUC ile
