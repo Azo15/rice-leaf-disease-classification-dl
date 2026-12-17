@@ -19,3 +19,4 @@ optuna>=3.5.0
 
 # Web Application
 streamlit>=1.30.0
+python-pptx>=1.0.0
